@@ -1,8 +1,12 @@
+# Caricati i dati da S3 a redshift possiamo usare l'api per interrogazioni ed elaborazioni. 
+# In questo esempio estraiamo i dati e li rendiamo visibili in un chart
+
 import redshift_connector
 import pandas as pd
 import matplotlib.pyplot as plt 
 import seaborn as sns
-    
+
+# Connessione a redshift (esempio in chiaro)
 conn_info = { 
     "host":'cypto-spacenames.626635429853.eu-north-1.redshift-serverless.amazonaws.com',
     "database":'dev',
